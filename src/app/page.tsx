@@ -1,103 +1,73 @@
 import Image from "next/image";
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <main className="bg-gray-50 text-gray-800">
+      {/* Navbar */}
+      <header className="bg-white shadow-md sticky top-0 z-50">
+        <nav className="container mx-auto flex justify-between items-center p-4">
+          <h1 className="text-2xl font-bold text-pink-600">Fashion Store</h1>
+          <ul className="flex gap-6">
+            <li><a href="#home" className="hover:text-pink-600">Home</a></li>
+            <li><a href="#about" className="hover:text-pink-600">About</a></li>
+            <li><a href="#services" className="hover:text-pink-600">Services</a></li>
+            <li><a href="#contact" className="hover:text-pink-600">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      {/* Home Section */}
+      <section id="home" className="container mx-auto flex flex-col md:flex-row items-center py-16 gap-8 scroll-mt-20">
+        <div className="md:w-1/2 text-center md:text-left">
+          <h2 className="text-4xl font-bold mb-4 text-pink-600">Welcome to Fashion Store</h2>
+          <p className="text-lg mb-6">Discover the latest trends in fashion with us. We bring modern, stylish clothing at affordable prices.</p>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+        <div className="md:w-1/2 flex justify-center">
+          <Image src="/ebu.jpg" alt="Home Fashion" width={500} height={350} className="rounded-lg shadow-md"/>
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section id="about" className="container mx-auto flex flex-col md:flex-row-reverse items-center py-16 gap-8 bg-gray-100 scroll-mt-20">
+        <div className="md:w-1/2 text-center md:text-left">
+          <h2 className="text-3xl font-bold mb-4">About Us</h2>
+          <p className="mb-6">We are a modern fashion brand bringing stylish clothing to everyone. Our mission is to make you look elegant and confident.</p>
+        </div>
+        <div className="md:w-1/2 flex justify-center">
+          <Image src="/vg.jpg" alt="About Fashion" width={500} height={350} className="rounded-lg shadow-md"/>
+        </div>
+      </section>
+
+      {/* Services Section */}
+      <section id="services" className="container mx-auto flex flex-col md:flex-row items-center py-16 gap-8 scroll-mt-20">
+        <div className="md:w-1/2 text-center md:text-left">
+          <h2 className="text-3xl font-bold mb-4">Our Services</h2>
+          <p className="mb-6">We provide custom clothing, styling advice, and an amazing online shopping experience. Explore our latest collections and offers.</p>
+        </div>
+        <div className="md:w-1/2 flex justify-center">
+          <Image src="/ac.jpg" alt="Services Fashion" width={500} height={350} className="rounded-lg shadow-md"/>
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section id="contact" className="container mx-auto flex flex-col md:flex-row-reverse items-center py-16 gap-8 bg-gray-100 scroll-mt-20">
+        <div className="md:w-1/2 text-center md:text-left">
+          <h2 className="text-3xl font-bold mb-4">Contact Us</h2>
+          <p className="mb-6">
+            Have questions? Reach us at{" "}
+            <span className="font-semibold">info@fashionstore.com</span><br/>
+            or call <span className="font-semibold">+92 300 1234567</span>.
+          </p>
+        </div>
+        <div className="md:w-1/2 flex justify-center">
+          <Image src="/inc.jpg" alt="Contact Fashion" width={500} height={350} className="rounded-lg shadow-md"/>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-gray-900 text-white text-center py-4">
+        © 2025 Fashion Store. All rights reserved.
       </footer>
-    </div>
+    </main>
   );
 }
